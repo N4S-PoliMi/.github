@@ -16,9 +16,9 @@ Our research focuses on the **modelling, simulation, and design of nuclear micro
 
 ## Team Members
 
-### Faculty & Principal Investigators
-* **Prof. Stefano Lorenzi** [Research Gate profile](https://www.researchgate.net/profile/Stefano-Lorenzi)
-* **Prof. Marco Enrico Ricotti** 
+### Professors
+* **Stefano Lorenzi** [Research Gate profile](https://www.researchgate.net/profile/Stefano-Lorenzi)
+* **Marco Enrico Ricotti** 
 
 ### Researchers & PhD Candidates
 * **Riccardo Boccelli** [Research Gate profile](https://www.researchgate.net/profile/Riccardo-Boccelli)
